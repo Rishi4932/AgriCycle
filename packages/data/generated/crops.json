@@ -1,0 +1,267 @@
+[
+  {
+    "id": "rice",
+    "name_en": "Rice (paddy)",
+    "name_hi": "धान",
+    "season": "kharif",
+    "regions": [
+      "Punjab",
+      "Uttar Pradesh"
+    ],
+    "residues": [
+      "rice-straw",
+      "rice-husk",
+      "rice-bran",
+      "rice-stubble"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "wheat",
+    "name_en": "Wheat",
+    "name_hi": "गेहूँ",
+    "season": "rabi",
+    "regions": [
+      "Haryana",
+      "Madhya Pradesh"
+    ],
+    "residues": [
+      "wheat-straw",
+      "wheat-chaff",
+      "wheat-bran",
+      "wheat-stubble"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "maize",
+    "name_en": "Maize",
+    "name_hi": "मक्का",
+    "season": "kharif",
+    "regions": [
+      "Uttar Pradesh",
+      "Maharashtra"
+    ],
+    "residues": [
+      "maize-stalk",
+      "maize-cob",
+      "maize-leaves",
+      "maize-stover"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "sugarcane",
+    "name_en": "Sugarcane",
+    "name_hi": "गन्ना",
+    "season": "annual",
+    "regions": [
+      "Madhya Pradesh",
+      "Rajasthan"
+    ],
+    "residues": [
+      "sugarcane-trash",
+      "bagasse",
+      "sugarcane-leaves"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "cotton",
+    "name_en": "Cotton",
+    "name_hi": "कपास",
+    "season": "kharif",
+    "regions": [
+      "Maharashtra",
+      "Bihar"
+    ],
+    "residues": [
+      "cotton-stalk",
+      "cotton-bolls",
+      "cottonseed-hull"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "mustard",
+    "name_en": "Mustard",
+    "name_hi": "सरसों",
+    "season": "rabi",
+    "regions": [
+      "Rajasthan",
+      "Karnataka"
+    ],
+    "residues": [
+      "mustard-stalk",
+      "mustard-husk",
+      "mustard-pods"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "soybean",
+    "name_en": "Soybean",
+    "name_hi": "सोयाबीन",
+    "season": "kharif",
+    "regions": [
+      "Bihar",
+      "Punjab"
+    ],
+    "residues": [
+      "soybean-straw",
+      "soybean-pods"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "groundnut",
+    "name_en": "Groundnut",
+    "name_hi": "मूंगफली",
+    "season": "kharif",
+    "regions": [
+      "Karnataka",
+      "Haryana"
+    ],
+    "residues": [
+      "groundnut-shell",
+      "groundnut-haulm"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "arhar",
+    "name_en": "Pigeon pea",
+    "name_hi": "अरहर",
+    "season": "kharif",
+    "regions": [
+      "Punjab",
+      "Uttar Pradesh"
+    ],
+    "residues": [
+      "arhar-stalk",
+      "arhar-pod-shell"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "gram",
+    "name_en": "Chickpea",
+    "name_hi": "चना",
+    "season": "rabi",
+    "regions": [
+      "Haryana",
+      "Madhya Pradesh"
+    ],
+    "residues": [
+      "gram-stalk",
+      "gram-husk"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "jute",
+    "name_en": "Jute",
+    "name_hi": "जूट",
+    "season": "kharif",
+    "regions": [
+      "Uttar Pradesh",
+      "Maharashtra"
+    ],
+    "residues": [
+      "jute-stick",
+      "jute-residue"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "bajra",
+    "name_en": "Pearl millet",
+    "name_hi": "बाजरा",
+    "season": "kharif",
+    "regions": [
+      "Madhya Pradesh",
+      "Rajasthan"
+    ],
+    "residues": [
+      "bajra-stalk",
+      "bajra-husk"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "jowar",
+    "name_en": "Sorghum",
+    "name_hi": "ज्वार",
+    "season": "kharif",
+    "regions": [
+      "Maharashtra",
+      "Bihar"
+    ],
+    "residues": [
+      "jowar-stalk",
+      "jowar-panicle"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "coconut",
+    "name_en": "Coconut",
+    "name_hi": "नारियल",
+    "season": "annual",
+    "regions": [
+      "Rajasthan",
+      "Karnataka"
+    ],
+    "residues": [
+      "coconut-husk",
+      "coconut-shell"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "banana",
+    "name_en": "Banana",
+    "name_hi": "केला",
+    "season": "annual",
+    "regions": [
+      "Bihar",
+      "Punjab"
+    ],
+    "residues": [
+      "banana-pseudostem",
+      "banana-leaves"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  },
+  {
+    "id": "potato",
+    "name_en": "Potato",
+    "name_hi": "आलू",
+    "season": "rabi",
+    "regions": [
+      "Karnataka",
+      "Haryana"
+    ],
+    "residues": [
+      "potato-haulm",
+      "potato-peel"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55
+  }
+]

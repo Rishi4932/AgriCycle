@@ -1,0 +1,1 @@
+import '../packages/data/scripts/seed';

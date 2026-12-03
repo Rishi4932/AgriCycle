@@ -1,0 +1,354 @@
+[
+  {
+    "id": "compost",
+    "name": "Compost",
+    "product": "Soil amendment",
+    "icon": "leaf",
+    "requirements": {
+      "max_moisture": 40,
+      "min_quantity_kg": 80,
+      "needs_equipment": false,
+      "needs_processor": false
+    },
+    "suitability_rules": [
+      "Moisture at or below 40%",
+      "Minimum batch 80 kg"
+    ],
+    "value_inr_per_tonne": {
+      "min": 250,
+      "max": 800
+    },
+    "co2e_emission_factor_kg_per_tonne": 850,
+    "co2e_avoided_per_tonne": {
+      "min": 364.9999999999999,
+      "max": 535
+    },
+    "capex_level": 1,
+    "time_to_product_days": 30,
+    "labour_level": 2,
+    "warnings": [],
+    "next_steps": [
+      "Check local compost requirements",
+      "Confirm moisture and transport costs before acting"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.5
+  },
+  {
+    "id": "vermicompost",
+    "name": "Vermicompost",
+    "product": "Nutrient-rich compost",
+    "icon": "leaf",
+    "requirements": {
+      "max_moisture": 35,
+      "min_quantity_kg": 70,
+      "needs_equipment": false,
+      "needs_processor": false
+    },
+    "suitability_rules": [
+      "Moisture at or below 35%",
+      "Minimum batch 70 kg"
+    ],
+    "value_inr_per_tonne": {
+      "min": 450,
+      "max": 1100
+    },
+    "co2e_emission_factor_kg_per_tonne": 900,
+    "co2e_avoided_per_tonne": {
+      "min": 309.9999999999999,
+      "max": 490
+    },
+    "capex_level": 2,
+    "time_to_product_days": 45,
+    "labour_level": 3,
+    "warnings": [],
+    "next_steps": [
+      "Check local vermicompost requirements",
+      "Confirm moisture and transport costs before acting"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.5
+  },
+  {
+    "id": "biochar",
+    "name": "Biochar",
+    "product": "Soil carbon amendment",
+    "icon": "diamond",
+    "requirements": {
+      "max_moisture": 20,
+      "min_quantity_kg": 500,
+      "needs_equipment": true,
+      "needs_processor": true
+    },
+    "suitability_rules": [
+      "Moisture at or below 20%",
+      "Minimum batch 500 kg"
+    ],
+    "value_inr_per_tonne": {
+      "min": 2500,
+      "max": 6000
+    },
+    "co2e_emission_factor_kg_per_tonne": 400,
+    "co2e_avoided_per_tonne": {
+      "min": 860,
+      "max": 940
+    },
+    "capex_level": 4,
+    "time_to_product_days": 14,
+    "labour_level": 3,
+    "warnings": [],
+    "next_steps": [
+      "Check local biochar requirements",
+      "Confirm moisture and transport costs before acting"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.5
+  },
+  {
+    "id": "biogas",
+    "name": "Biogas",
+    "product": "Renewable gas and digestate",
+    "icon": "circle",
+    "requirements": {
+      "max_moisture": 75,
+      "min_quantity_kg": 1000,
+      "needs_equipment": true,
+      "needs_processor": true
+    },
+    "suitability_rules": [
+      "Moisture at or below 75%",
+      "Minimum batch 1000 kg"
+    ],
+    "value_inr_per_tonne": {
+      "min": 1000,
+      "max": 3000
+    },
+    "co2e_emission_factor_kg_per_tonne": 300,
+    "co2e_avoided_per_tonne": {
+      "min": 970,
+      "max": 1030
+    },
+    "capex_level": 5,
+    "time_to_product_days": 30,
+    "labour_level": 4,
+    "warnings": [],
+    "next_steps": [
+      "Check local biogas requirements",
+      "Confirm moisture and transport costs before acting"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.5
+  },
+  {
+    "id": "pellets",
+    "name": "Briquettes & pellets",
+    "product": "Solid biofuel",
+    "icon": "layers",
+    "requirements": {
+      "max_moisture": 15,
+      "min_quantity_kg": 800,
+      "needs_equipment": true,
+      "needs_processor": true
+    },
+    "suitability_rules": [
+      "Moisture at or below 15%",
+      "Minimum batch 800 kg"
+    ],
+    "value_inr_per_tonne": {
+      "min": 1800,
+      "max": 4200
+    },
+    "co2e_emission_factor_kg_per_tonne": 650,
+    "co2e_avoided_per_tonne": {
+      "min": 584.9999999999999,
+      "max": 715
+    },
+    "capex_level": 4,
+    "time_to_product_days": 10,
+    "labour_level": 3,
+    "warnings": [],
+    "next_steps": [
+      "Check local briquettes & pellets requirements",
+      "Confirm moisture and transport costs before acting"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.5
+  },
+  {
+    "id": "mulching",
+    "name": "In-situ mulching",
+    "product": "Soil cover",
+    "icon": "waves",
+    "requirements": {
+      "max_moisture": 65,
+      "min_quantity_kg": 0,
+      "needs_equipment": false,
+      "needs_processor": false
+    },
+    "suitability_rules": [
+      "Moisture at or below 65%",
+      "Minimum batch 0 kg"
+    ],
+    "value_inr_per_tonne": {
+      "min": 0,
+      "max": 100
+    },
+    "co2e_emission_factor_kg_per_tonne": 700,
+    "co2e_avoided_per_tonne": {
+      "min": 529.9999999999999,
+      "max": 670
+    },
+    "capex_level": 1,
+    "time_to_product_days": 14,
+    "labour_level": 1,
+    "warnings": [],
+    "next_steps": [
+      "Check local in-situ mulching requirements",
+      "Confirm moisture and transport costs before acting"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.5
+  },
+  {
+    "id": "mushrooms",
+    "name": "Mushroom substrate",
+    "product": "Edible mushrooms",
+    "icon": "circle-dot",
+    "requirements": {
+      "max_moisture": 65,
+      "min_quantity_kg": 500,
+      "needs_equipment": true,
+      "needs_processor": false
+    },
+    "suitability_rules": [
+      "Moisture at or below 65%",
+      "Minimum batch 500 kg"
+    ],
+    "value_inr_per_tonne": {
+      "min": 1200,
+      "max": 3800
+    },
+    "co2e_emission_factor_kg_per_tonne": 850,
+    "co2e_avoided_per_tonne": {
+      "min": 364.9999999999999,
+      "max": 535
+    },
+    "capex_level": 3,
+    "time_to_product_days": 35,
+    "labour_level": 4,
+    "warnings": [],
+    "next_steps": [
+      "Check local mushroom substrate requirements",
+      "Confirm moisture and transport costs before acting"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.5
+  },
+  {
+    "id": "fodder",
+    "name": "Animal fodder",
+    "product": "Livestock feed",
+    "icon": "diamond",
+    "requirements": {
+      "max_moisture": 18,
+      "min_quantity_kg": 100,
+      "needs_equipment": false,
+      "needs_processor": false
+    },
+    "suitability_rules": [
+      "Moisture at or below 18%",
+      "Minimum batch 100 kg"
+    ],
+    "value_inr_per_tonne": {
+      "min": 500,
+      "max": 1400
+    },
+    "co2e_emission_factor_kg_per_tonne": 1000,
+    "co2e_avoided_per_tonne": {
+      "min": 200,
+      "max": 400
+    },
+    "capex_level": 1,
+    "time_to_product_days": 7,
+    "labour_level": 2,
+    "warnings": [
+      "Only feed residues confirmed safe by a local livestock adviser."
+    ],
+    "next_steps": [
+      "Check local animal fodder requirements",
+      "Confirm moisture and transport costs before acting"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.5
+  },
+  {
+    "id": "packaging",
+    "name": "Packaging & board material",
+    "product": "Fiberboard and biomaterials",
+    "icon": "layers",
+    "requirements": {
+      "max_moisture": 18,
+      "min_quantity_kg": 1000,
+      "needs_equipment": true,
+      "needs_processor": true
+    },
+    "suitability_rules": [
+      "Moisture at or below 18%",
+      "Minimum batch 1000 kg"
+    ],
+    "value_inr_per_tonne": {
+      "min": 2200,
+      "max": 5200
+    },
+    "co2e_emission_factor_kg_per_tonne": 750,
+    "co2e_avoided_per_tonne": {
+      "min": 474.9999999999999,
+      "max": 625
+    },
+    "capex_level": 5,
+    "time_to_product_days": 60,
+    "labour_level": 4,
+    "warnings": [],
+    "next_steps": [
+      "Check local packaging & board material requirements",
+      "Confirm moisture and transport costs before acting"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.5
+  },
+  {
+    "id": "processor-sale",
+    "name": "Local processor sale",
+    "product": "Marketable biomass feedstock",
+    "icon": "arrow-up-right",
+    "requirements": {
+      "max_moisture": 20,
+      "min_quantity_kg": 400,
+      "needs_equipment": false,
+      "needs_processor": true
+    },
+    "suitability_rules": [
+      "Moisture at or below 20%",
+      "Minimum batch 400 kg"
+    ],
+    "value_inr_per_tonne": {
+      "min": 700,
+      "max": 2500
+    },
+    "co2e_emission_factor_kg_per_tonne": 900,
+    "co2e_avoided_per_tonne": {
+      "min": 309.9999999999999,
+      "max": 490
+    },
+    "capex_level": 2,
+    "time_to_product_days": 7,
+    "labour_level": 1,
+    "warnings": [],
+    "next_steps": [
+      "Check local local processor sale requirements",
+      "Confirm moisture and transport costs before acting"
+    ],
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.5
+  }
+]

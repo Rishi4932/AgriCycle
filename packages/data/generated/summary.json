@@ -1,0 +1,8 @@
+{
+  "records": 400,
+  "totalQuantityTonnes": 4796,
+  "burnPercentage": 25,
+  "regionCount": 8,
+  "source": "Computed summary of synthetic seeded demonstration records",
+  "confidence": 0.2
+}

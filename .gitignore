@@ -1,0 +1,11 @@
+node_modules/
+**/.types/
+**/dist/
+coverage/
+.env
+*.py[cod]
+__pycache__/
+.pytest_cache/
+*.tsbuildinfo
+test-results/
+playwright-report/

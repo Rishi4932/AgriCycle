@@ -1,0 +1,13 @@
+{
+  "name": "@agricycle/data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./knowledge": "./src/knowledge.ts",
+    "./dataset": "./src/dataset.ts",
+    "./summary": "./src/summary.ts"
+  },
+  "dependencies": { "zod": "^3.24.1" }
+}

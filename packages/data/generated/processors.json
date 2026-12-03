@@ -1,0 +1,1038 @@
+[
+  {
+    "id": "demo-processor-01",
+    "name": "Punjab biochar unit 1",
+    "type": "biochar unit",
+    "pathways": [
+      "compost"
+    ],
+    "lat": 31.1,
+    "lng": 75.3,
+    "accepted_residues": [
+      "rice-straw",
+      "mustard-stalk",
+      "coconut-shell",
+      "rice-stubble",
+      "jute-residue"
+    ],
+    "capacity_t_per_month": 20,
+    "price_inr_per_tonne": 500,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-02",
+    "name": "Haryana biogas plant 1",
+    "type": "biogas plant",
+    "pathways": [
+      "vermicompost"
+    ],
+    "lat": 29.17,
+    "lng": 76.23,
+    "accepted_residues": [
+      "rice-husk",
+      "soybean-straw",
+      "banana-pseudostem",
+      "wheat-bran",
+      "bajra-husk"
+    ],
+    "capacity_t_per_month": 37,
+    "price_inr_per_tonne": 613,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-03",
+    "name": "Uttar Pradesh pellet maker 1",
+    "type": "pellet maker",
+    "pathways": [
+      "biochar"
+    ],
+    "lat": 26.84,
+    "lng": 81.16,
+    "accepted_residues": [
+      "wheat-straw",
+      "groundnut-shell",
+      "potato-haulm",
+      "wheat-stubble",
+      "jowar-panicle"
+    ],
+    "capacity_t_per_month": 54,
+    "price_inr_per_tonne": 726,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-04",
+    "name": "Madhya Pradesh compost unit 1",
+    "type": "compost unit",
+    "pathways": [
+      "biogas"
+    ],
+    "lat": 23.71,
+    "lng": 78.64,
+    "accepted_residues": [
+      "wheat-chaff",
+      "arhar-stalk",
+      "sugarcane-leaves",
+      "maize-stover",
+      "banana-leaves"
+    ],
+    "capacity_t_per_month": 71,
+    "price_inr_per_tonne": 839,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-05",
+    "name": "Maharashtra FPO 1",
+    "type": "FPO",
+    "pathways": [
+      "pellets"
+    ],
+    "lat": 19.78,
+    "lng": 75.87,
+    "accepted_residues": [
+      "maize-stalk",
+      "gram-stalk",
+      "maize-leaves",
+      "cottonseed-hull",
+      "potato-peel"
+    ],
+    "capacity_t_per_month": 88,
+    "price_inr_per_tonne": 952,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-06",
+    "name": "Rajasthan biomass aggregator 1",
+    "type": "biomass aggregator",
+    "pathways": [
+      "mulching"
+    ],
+    "lat": 27.25,
+    "lng": 74.5,
+    "accepted_residues": [
+      "maize-cob",
+      "jute-stick",
+      "cotton-bolls",
+      "mustard-pods"
+    ],
+    "capacity_t_per_month": 105,
+    "price_inr_per_tonne": 1065,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-07",
+    "name": "Bihar biochar unit 1",
+    "type": "biochar unit",
+    "pathways": [
+      "mushrooms"
+    ],
+    "lat": 25.72,
+    "lng": 85.18,
+    "accepted_residues": [
+      "sugarcane-trash",
+      "bajra-stalk",
+      "soybean-pods",
+      "groundnut-haulm"
+    ],
+    "capacity_t_per_month": 122,
+    "price_inr_per_tonne": 1178,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-08",
+    "name": "Karnataka biogas plant 1",
+    "type": "biogas plant",
+    "pathways": [
+      "fodder"
+    ],
+    "lat": 15.59,
+    "lng": 75.91,
+    "accepted_residues": [
+      "bagasse",
+      "jowar-stalk",
+      "mustard-husk",
+      "arhar-pod-shell"
+    ],
+    "capacity_t_per_month": 139,
+    "price_inr_per_tonne": 1291,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-09",
+    "name": "Punjab pellet maker 2",
+    "type": "pellet maker",
+    "pathways": [
+      "packaging"
+    ],
+    "lat": 31.26,
+    "lng": 75.64,
+    "accepted_residues": [
+      "cotton-stalk",
+      "coconut-husk",
+      "rice-bran",
+      "gram-husk"
+    ],
+    "capacity_t_per_month": 156,
+    "price_inr_per_tonne": 1404,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-10",
+    "name": "Haryana compost unit 2",
+    "type": "compost unit",
+    "pathways": [
+      "processor-sale"
+    ],
+    "lat": 29.03,
+    "lng": 76.22,
+    "accepted_residues": [
+      "rice-straw",
+      "mustard-stalk",
+      "coconut-shell",
+      "rice-stubble",
+      "jute-residue"
+    ],
+    "capacity_t_per_month": 173,
+    "price_inr_per_tonne": 1517,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-11",
+    "name": "Uttar Pradesh FPO 2",
+    "type": "FPO",
+    "pathways": [
+      "compost"
+    ],
+    "lat": 27,
+    "lng": 81.15,
+    "accepted_residues": [
+      "rice-husk",
+      "soybean-straw",
+      "banana-pseudostem",
+      "wheat-bran",
+      "bajra-husk"
+    ],
+    "capacity_t_per_month": 190,
+    "price_inr_per_tonne": 1630,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-12",
+    "name": "Madhya Pradesh biomass aggregator 2",
+    "type": "biomass aggregator",
+    "pathways": [
+      "vermicompost"
+    ],
+    "lat": 23.57,
+    "lng": 78.63,
+    "accepted_residues": [
+      "wheat-straw",
+      "groundnut-shell",
+      "potato-haulm",
+      "wheat-stubble",
+      "jowar-panicle"
+    ],
+    "capacity_t_per_month": 27,
+    "price_inr_per_tonne": 1743,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-13",
+    "name": "Maharashtra biochar unit 2",
+    "type": "biochar unit",
+    "pathways": [
+      "biochar"
+    ],
+    "lat": 19.94,
+    "lng": 75.86,
+    "accepted_residues": [
+      "wheat-chaff",
+      "arhar-stalk",
+      "sugarcane-leaves",
+      "maize-stover",
+      "banana-leaves"
+    ],
+    "capacity_t_per_month": 44,
+    "price_inr_per_tonne": 1856,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-14",
+    "name": "Rajasthan biogas plant 2",
+    "type": "biogas plant",
+    "pathways": [
+      "biogas"
+    ],
+    "lat": 27.11,
+    "lng": 74.49,
+    "accepted_residues": [
+      "maize-stalk",
+      "gram-stalk",
+      "maize-leaves",
+      "cottonseed-hull",
+      "potato-peel"
+    ],
+    "capacity_t_per_month": 61,
+    "price_inr_per_tonne": 1969,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-15",
+    "name": "Bihar pellet maker 2",
+    "type": "pellet maker",
+    "pathways": [
+      "pellets"
+    ],
+    "lat": 25.88,
+    "lng": 85.17,
+    "accepted_residues": [
+      "maize-cob",
+      "jute-stick",
+      "cotton-bolls",
+      "mustard-pods"
+    ],
+    "capacity_t_per_month": 78,
+    "price_inr_per_tonne": 2082,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-16",
+    "name": "Karnataka compost unit 2",
+    "type": "compost unit",
+    "pathways": [
+      "mulching"
+    ],
+    "lat": 15.45,
+    "lng": 75.9,
+    "accepted_residues": [
+      "sugarcane-trash",
+      "bajra-stalk",
+      "soybean-pods",
+      "groundnut-haulm"
+    ],
+    "capacity_t_per_month": 95,
+    "price_inr_per_tonne": 2195,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-17",
+    "name": "Punjab FPO 3",
+    "type": "FPO",
+    "pathways": [
+      "mushrooms"
+    ],
+    "lat": 31.12,
+    "lng": 75.63,
+    "accepted_residues": [
+      "bagasse",
+      "jowar-stalk",
+      "mustard-husk",
+      "arhar-pod-shell"
+    ],
+    "capacity_t_per_month": 112,
+    "price_inr_per_tonne": 2308,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-18",
+    "name": "Haryana biomass aggregator 3",
+    "type": "biomass aggregator",
+    "pathways": [
+      "fodder"
+    ],
+    "lat": 29.19,
+    "lng": 76.21,
+    "accepted_residues": [
+      "cotton-stalk",
+      "coconut-husk",
+      "rice-bran",
+      "gram-husk"
+    ],
+    "capacity_t_per_month": 129,
+    "price_inr_per_tonne": 2421,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-19",
+    "name": "Uttar Pradesh biochar unit 3",
+    "type": "biochar unit",
+    "pathways": [
+      "packaging"
+    ],
+    "lat": 26.86,
+    "lng": 81.14,
+    "accepted_residues": [
+      "rice-straw",
+      "mustard-stalk",
+      "coconut-shell",
+      "rice-stubble",
+      "jute-residue"
+    ],
+    "capacity_t_per_month": 146,
+    "price_inr_per_tonne": 2534,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-20",
+    "name": "Madhya Pradesh biogas plant 3",
+    "type": "biogas plant",
+    "pathways": [
+      "processor-sale"
+    ],
+    "lat": 23.73,
+    "lng": 78.62,
+    "accepted_residues": [
+      "rice-husk",
+      "soybean-straw",
+      "banana-pseudostem",
+      "wheat-bran",
+      "bajra-husk"
+    ],
+    "capacity_t_per_month": 163,
+    "price_inr_per_tonne": 2647,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-21",
+    "name": "Maharashtra pellet maker 3",
+    "type": "pellet maker",
+    "pathways": [
+      "compost"
+    ],
+    "lat": 19.8,
+    "lng": 75.85,
+    "accepted_residues": [
+      "wheat-straw",
+      "groundnut-shell",
+      "potato-haulm",
+      "wheat-stubble",
+      "jowar-panicle"
+    ],
+    "capacity_t_per_month": 180,
+    "price_inr_per_tonne": 2760,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-22",
+    "name": "Rajasthan compost unit 3",
+    "type": "compost unit",
+    "pathways": [
+      "vermicompost"
+    ],
+    "lat": 27.27,
+    "lng": 74.48,
+    "accepted_residues": [
+      "wheat-chaff",
+      "arhar-stalk",
+      "sugarcane-leaves",
+      "maize-stover",
+      "banana-leaves"
+    ],
+    "capacity_t_per_month": 197,
+    "price_inr_per_tonne": 2873,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-23",
+    "name": "Bihar FPO 3",
+    "type": "FPO",
+    "pathways": [
+      "biochar"
+    ],
+    "lat": 25.74,
+    "lng": 85.16,
+    "accepted_residues": [
+      "maize-stalk",
+      "gram-stalk",
+      "maize-leaves",
+      "cottonseed-hull",
+      "potato-peel"
+    ],
+    "capacity_t_per_month": 34,
+    "price_inr_per_tonne": 2986,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-24",
+    "name": "Karnataka biomass aggregator 3",
+    "type": "biomass aggregator",
+    "pathways": [
+      "biogas"
+    ],
+    "lat": 15.31,
+    "lng": 75.89,
+    "accepted_residues": [
+      "maize-cob",
+      "jute-stick",
+      "cotton-bolls",
+      "mustard-pods"
+    ],
+    "capacity_t_per_month": 51,
+    "price_inr_per_tonne": 3099,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-25",
+    "name": "Punjab biochar unit 4",
+    "type": "biochar unit",
+    "pathways": [
+      "pellets"
+    ],
+    "lat": 31.28,
+    "lng": 75.62,
+    "accepted_residues": [
+      "sugarcane-trash",
+      "bajra-stalk",
+      "soybean-pods",
+      "groundnut-haulm"
+    ],
+    "capacity_t_per_month": 68,
+    "price_inr_per_tonne": 3212,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-26",
+    "name": "Haryana biogas plant 4",
+    "type": "biogas plant",
+    "pathways": [
+      "mulching"
+    ],
+    "lat": 29.05,
+    "lng": 76.2,
+    "accepted_residues": [
+      "bagasse",
+      "jowar-stalk",
+      "mustard-husk",
+      "arhar-pod-shell"
+    ],
+    "capacity_t_per_month": 85,
+    "price_inr_per_tonne": 3325,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-27",
+    "name": "Uttar Pradesh pellet maker 4",
+    "type": "pellet maker",
+    "pathways": [
+      "mushrooms"
+    ],
+    "lat": 27.02,
+    "lng": 81.13,
+    "accepted_residues": [
+      "cotton-stalk",
+      "coconut-husk",
+      "rice-bran",
+      "gram-husk"
+    ],
+    "capacity_t_per_month": 102,
+    "price_inr_per_tonne": 3438,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-28",
+    "name": "Madhya Pradesh compost unit 4",
+    "type": "compost unit",
+    "pathways": [
+      "fodder"
+    ],
+    "lat": 23.59,
+    "lng": 78.61,
+    "accepted_residues": [
+      "rice-straw",
+      "mustard-stalk",
+      "coconut-shell",
+      "rice-stubble",
+      "jute-residue"
+    ],
+    "capacity_t_per_month": 119,
+    "price_inr_per_tonne": 3551,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-29",
+    "name": "Maharashtra FPO 4",
+    "type": "FPO",
+    "pathways": [
+      "packaging"
+    ],
+    "lat": 19.96,
+    "lng": 75.84,
+    "accepted_residues": [
+      "rice-husk",
+      "soybean-straw",
+      "banana-pseudostem",
+      "wheat-bran",
+      "bajra-husk"
+    ],
+    "capacity_t_per_month": 136,
+    "price_inr_per_tonne": 3664,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-30",
+    "name": "Rajasthan biomass aggregator 4",
+    "type": "biomass aggregator",
+    "pathways": [
+      "processor-sale"
+    ],
+    "lat": 27.13,
+    "lng": 74.47,
+    "accepted_residues": [
+      "wheat-straw",
+      "groundnut-shell",
+      "potato-haulm",
+      "wheat-stubble",
+      "jowar-panicle"
+    ],
+    "capacity_t_per_month": 153,
+    "price_inr_per_tonne": 3777,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-31",
+    "name": "Bihar biochar unit 4",
+    "type": "biochar unit",
+    "pathways": [
+      "compost"
+    ],
+    "lat": 25.6,
+    "lng": 85.15,
+    "accepted_residues": [
+      "wheat-chaff",
+      "arhar-stalk",
+      "sugarcane-leaves",
+      "maize-stover",
+      "banana-leaves"
+    ],
+    "capacity_t_per_month": 170,
+    "price_inr_per_tonne": 3890,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-32",
+    "name": "Karnataka biogas plant 4",
+    "type": "biogas plant",
+    "pathways": [
+      "vermicompost"
+    ],
+    "lat": 15.47,
+    "lng": 75.88,
+    "accepted_residues": [
+      "maize-stalk",
+      "gram-stalk",
+      "maize-leaves",
+      "cottonseed-hull",
+      "potato-peel"
+    ],
+    "capacity_t_per_month": 187,
+    "price_inr_per_tonne": 4003,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-33",
+    "name": "Punjab pellet maker 5",
+    "type": "pellet maker",
+    "pathways": [
+      "biochar"
+    ],
+    "lat": 31.14,
+    "lng": 75.61,
+    "accepted_residues": [
+      "maize-cob",
+      "jute-stick",
+      "cotton-bolls",
+      "mustard-pods"
+    ],
+    "capacity_t_per_month": 24,
+    "price_inr_per_tonne": 4116,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-34",
+    "name": "Haryana compost unit 5",
+    "type": "compost unit",
+    "pathways": [
+      "biogas"
+    ],
+    "lat": 29.21,
+    "lng": 76.19,
+    "accepted_residues": [
+      "sugarcane-trash",
+      "bajra-stalk",
+      "soybean-pods",
+      "groundnut-haulm"
+    ],
+    "capacity_t_per_month": 41,
+    "price_inr_per_tonne": 4229,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-35",
+    "name": "Uttar Pradesh FPO 5",
+    "type": "FPO",
+    "pathways": [
+      "pellets"
+    ],
+    "lat": 26.88,
+    "lng": 81.12,
+    "accepted_residues": [
+      "bagasse",
+      "jowar-stalk",
+      "mustard-husk",
+      "arhar-pod-shell"
+    ],
+    "capacity_t_per_month": 58,
+    "price_inr_per_tonne": 4342,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-36",
+    "name": "Madhya Pradesh biomass aggregator 5",
+    "type": "biomass aggregator",
+    "pathways": [
+      "mulching"
+    ],
+    "lat": 23.75,
+    "lng": 78.6,
+    "accepted_residues": [
+      "cotton-stalk",
+      "coconut-husk",
+      "rice-bran",
+      "gram-husk"
+    ],
+    "capacity_t_per_month": 75,
+    "price_inr_per_tonne": 4455,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-37",
+    "name": "Maharashtra biochar unit 5",
+    "type": "biochar unit",
+    "pathways": [
+      "mushrooms"
+    ],
+    "lat": 19.82,
+    "lng": 75.83,
+    "accepted_residues": [
+      "rice-straw",
+      "mustard-stalk",
+      "coconut-shell",
+      "rice-stubble",
+      "jute-residue"
+    ],
+    "capacity_t_per_month": 92,
+    "price_inr_per_tonne": 4568,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-38",
+    "name": "Rajasthan biogas plant 5",
+    "type": "biogas plant",
+    "pathways": [
+      "fodder"
+    ],
+    "lat": 27.29,
+    "lng": 74.46,
+    "accepted_residues": [
+      "rice-husk",
+      "soybean-straw",
+      "banana-pseudostem",
+      "wheat-bran",
+      "bajra-husk"
+    ],
+    "capacity_t_per_month": 109,
+    "price_inr_per_tonne": 4681,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-39",
+    "name": "Bihar pellet maker 5",
+    "type": "pellet maker",
+    "pathways": [
+      "packaging"
+    ],
+    "lat": 25.76,
+    "lng": 85.14,
+    "accepted_residues": [
+      "wheat-straw",
+      "groundnut-shell",
+      "potato-haulm",
+      "wheat-stubble",
+      "jowar-panicle"
+    ],
+    "capacity_t_per_month": 126,
+    "price_inr_per_tonne": 4794,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-40",
+    "name": "Karnataka compost unit 5",
+    "type": "compost unit",
+    "pathways": [
+      "processor-sale"
+    ],
+    "lat": 15.33,
+    "lng": 75.87,
+    "accepted_residues": [
+      "wheat-chaff",
+      "arhar-stalk",
+      "sugarcane-leaves",
+      "maize-stover",
+      "banana-leaves"
+    ],
+    "capacity_t_per_month": 143,
+    "price_inr_per_tonne": 4907,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-41",
+    "name": "Punjab FPO 6",
+    "type": "FPO",
+    "pathways": [
+      "compost"
+    ],
+    "lat": 31.3,
+    "lng": 75.6,
+    "accepted_residues": [
+      "maize-stalk",
+      "gram-stalk",
+      "maize-leaves",
+      "cottonseed-hull",
+      "potato-peel"
+    ],
+    "capacity_t_per_month": 160,
+    "price_inr_per_tonne": 5020,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-42",
+    "name": "Haryana biomass aggregator 6",
+    "type": "biomass aggregator",
+    "pathways": [
+      "vermicompost"
+    ],
+    "lat": 29.07,
+    "lng": 76.18,
+    "accepted_residues": [
+      "maize-cob",
+      "jute-stick",
+      "cotton-bolls",
+      "mustard-pods"
+    ],
+    "capacity_t_per_month": 177,
+    "price_inr_per_tonne": 5133,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-43",
+    "name": "Uttar Pradesh biochar unit 6",
+    "type": "biochar unit",
+    "pathways": [
+      "biochar"
+    ],
+    "lat": 27.04,
+    "lng": 81.11,
+    "accepted_residues": [
+      "sugarcane-trash",
+      "bajra-stalk",
+      "soybean-pods",
+      "groundnut-haulm"
+    ],
+    "capacity_t_per_month": 194,
+    "price_inr_per_tonne": 5246,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-44",
+    "name": "Madhya Pradesh biogas plant 6",
+    "type": "biogas plant",
+    "pathways": [
+      "biogas"
+    ],
+    "lat": 23.61,
+    "lng": 78.94,
+    "accepted_residues": [
+      "bagasse",
+      "jowar-stalk",
+      "mustard-husk",
+      "arhar-pod-shell"
+    ],
+    "capacity_t_per_month": 31,
+    "price_inr_per_tonne": 5359,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-45",
+    "name": "Maharashtra pellet maker 6",
+    "type": "pellet maker",
+    "pathways": [
+      "pellets"
+    ],
+    "lat": 19.98,
+    "lng": 75.82,
+    "accepted_residues": [
+      "cotton-stalk",
+      "coconut-husk",
+      "rice-bran",
+      "gram-husk"
+    ],
+    "capacity_t_per_month": 48,
+    "price_inr_per_tonne": 5472,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-46",
+    "name": "Rajasthan compost unit 6",
+    "type": "compost unit",
+    "pathways": [
+      "mulching"
+    ],
+    "lat": 27.15,
+    "lng": 74.45,
+    "accepted_residues": [
+      "rice-straw",
+      "mustard-stalk",
+      "coconut-shell",
+      "rice-stubble",
+      "jute-residue"
+    ],
+    "capacity_t_per_month": 65,
+    "price_inr_per_tonne": 585,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-47",
+    "name": "Bihar FPO 6",
+    "type": "FPO",
+    "pathways": [
+      "mushrooms"
+    ],
+    "lat": 25.62,
+    "lng": 85.13,
+    "accepted_residues": [
+      "rice-husk",
+      "soybean-straw",
+      "banana-pseudostem",
+      "wheat-bran",
+      "bajra-husk"
+    ],
+    "capacity_t_per_month": 82,
+    "price_inr_per_tonne": 698,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  },
+  {
+    "id": "demo-processor-48",
+    "name": "Karnataka biomass aggregator 6",
+    "type": "biomass aggregator",
+    "pathways": [
+      "fodder"
+    ],
+    "lat": 15.49,
+    "lng": 75.86,
+    "accepted_residues": [
+      "wheat-straw",
+      "groundnut-shell",
+      "potato-haulm",
+      "wheat-stubble",
+      "jowar-panicle"
+    ],
+    "capacity_t_per_month": 99,
+    "price_inr_per_tonne": 811,
+    "contact_demo": "Demo contact only; no real contact details",
+    "source": "Synthetic demo data",
+    "confidence": 0.2
+  }
+]

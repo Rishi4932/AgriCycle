@@ -1,0 +1,82 @@
+[
+  {
+    "residueId": "rice-straw",
+    "quantityKg": 5000,
+    "moisturePct": 12,
+    "distanceKm": 8,
+    "processorsAvailable": false,
+    "preset": "income"
+  },
+  {
+    "residueId": "rice-husk",
+    "quantityKg": 5350,
+    "moisturePct": 20,
+    "distanceKm": 15,
+    "processorsAvailable": true,
+    "preset": "effort"
+  },
+  {
+    "residueId": "wheat-straw",
+    "quantityKg": 5700,
+    "moisturePct": 32,
+    "distanceKm": 22,
+    "processorsAvailable": true,
+    "preset": "climate"
+  },
+  {
+    "residueId": "wheat-chaff",
+    "quantityKg": 6050,
+    "moisturePct": 42,
+    "distanceKm": 29,
+    "processorsAvailable": false,
+    "preset": "income"
+  },
+  {
+    "residueId": "maize-stalk",
+    "quantityKg": 6400,
+    "moisturePct": 55,
+    "distanceKm": 36,
+    "processorsAvailable": true,
+    "preset": "effort"
+  },
+  {
+    "residueId": "maize-cob",
+    "quantityKg": 6750,
+    "moisturePct": 12,
+    "distanceKm": 43,
+    "processorsAvailable": true,
+    "preset": "climate"
+  },
+  {
+    "residueId": "sugarcane-trash",
+    "quantityKg": 7100,
+    "moisturePct": 20,
+    "distanceKm": 8,
+    "processorsAvailable": false,
+    "preset": "income"
+  },
+  {
+    "residueId": "bagasse",
+    "quantityKg": 7450,
+    "moisturePct": 32,
+    "distanceKm": 15,
+    "processorsAvailable": true,
+    "preset": "effort"
+  },
+  {
+    "residueId": "cotton-stalk",
+    "quantityKg": 7800,
+    "moisturePct": 42,
+    "distanceKm": 22,
+    "processorsAvailable": true,
+    "preset": "climate"
+  },
+  {
+    "residueId": "mustard-stalk",
+    "quantityKg": 8150,
+    "moisturePct": 55,
+    "distanceKm": 29,
+    "processorsAvailable": false,
+    "preset": "income"
+  }
+]

@@ -1,0 +1,1314 @@
+[
+  {
+    "id": "rice-straw",
+    "cropId": "rice",
+    "name_en": "Rice straw",
+    "name_hi": "Rice straw",
+    "residue_to_product_ratio": [
+      0.36,
+      0.48
+    ],
+    "moisture_pct_range": [
+      24,
+      58
+    ],
+    "cn_ratio": 25,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      11,
+      14
+    ],
+    "bulk_density_kg_m3": 45,
+    "silica_flag": true,
+    "ash_pct": 4,
+    "safeFeed": false,
+    "seasonality_days_window": 45,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1150
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "rice-husk",
+    "cropId": "rice",
+    "name_en": "Rice husk",
+    "name_hi": "Rice husk",
+    "residue_to_product_ratio": [
+      0.53,
+      0.71
+    ],
+    "moisture_pct_range": [
+      10,
+      14
+    ],
+    "cn_ratio": 32,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      12,
+      15
+    ],
+    "bulk_density_kg_m3": 58,
+    "silica_flag": true,
+    "ash_pct": 7,
+    "safeFeed": false,
+    "seasonality_days_window": 56,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1187
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "wheat-straw",
+    "cropId": "wheat",
+    "name_en": "Wheat straw",
+    "name_hi": "Wheat straw",
+    "residue_to_product_ratio": [
+      0.3,
+      0.4
+    ],
+    "moisture_pct_range": [
+      30,
+      45
+    ],
+    "cn_ratio": 39,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      13,
+      16
+    ],
+    "bulk_density_kg_m3": 71,
+    "silica_flag": false,
+    "ash_pct": 10,
+    "safeFeed": true,
+    "seasonality_days_window": 67,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1224
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "wheat-chaff",
+    "cropId": "wheat",
+    "name_en": "Wheat chaff",
+    "name_hi": "Wheat chaff",
+    "residue_to_product_ratio": [
+      0.24,
+      0.32
+    ],
+    "moisture_pct_range": [
+      20,
+      35
+    ],
+    "cn_ratio": 46,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      14,
+      17
+    ],
+    "bulk_density_kg_m3": 84,
+    "silica_flag": false,
+    "ash_pct": 13,
+    "safeFeed": true,
+    "seasonality_days_window": 78,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1261
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "maize-stalk",
+    "cropId": "maize",
+    "name_en": "Maize stalk",
+    "name_hi": "Maize stalk",
+    "residue_to_product_ratio": [
+      0.15,
+      0.21
+    ],
+    "moisture_pct_range": [
+      35,
+      60
+    ],
+    "cn_ratio": 53,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      15,
+      18
+    ],
+    "bulk_density_kg_m3": 97,
+    "silica_flag": false,
+    "ash_pct": 16,
+    "safeFeed": false,
+    "seasonality_days_window": 89,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1298
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "maize-cob",
+    "cropId": "maize",
+    "name_en": "Maize cob",
+    "name_hi": "Maize cob",
+    "residue_to_product_ratio": [
+      0.14,
+      0.18
+    ],
+    "moisture_pct_range": [
+      12,
+      25
+    ],
+    "cn_ratio": 60,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      11,
+      19
+    ],
+    "bulk_density_kg_m3": 110,
+    "silica_flag": false,
+    "ash_pct": 19,
+    "safeFeed": true,
+    "seasonality_days_window": 100,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1335
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "sugarcane-trash",
+    "cropId": "sugarcane",
+    "name_en": "Sugarcane trash",
+    "name_hi": "Sugarcane trash",
+    "residue_to_product_ratio": [
+      0.1,
+      0.14
+    ],
+    "moisture_pct_range": [
+      45,
+      70
+    ],
+    "cn_ratio": 67,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      12,
+      20
+    ],
+    "bulk_density_kg_m3": 123,
+    "silica_flag": false,
+    "ash_pct": 6,
+    "safeFeed": true,
+    "seasonality_days_window": 111,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1372
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "bagasse",
+    "cropId": "sugarcane",
+    "name_en": "Bagasse",
+    "name_hi": "Bagasse",
+    "residue_to_product_ratio": [
+      0.08,
+      0.1
+    ],
+    "moisture_pct_range": [
+      45,
+      55
+    ],
+    "cn_ratio": 74,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      13,
+      14
+    ],
+    "bulk_density_kg_m3": 136,
+    "silica_flag": false,
+    "ash_pct": 9,
+    "safeFeed": true,
+    "seasonality_days_window": 122,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1409
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "cotton-stalk",
+    "cropId": "cotton",
+    "name_en": "Cotton stalk",
+    "name_hi": "Cotton stalk",
+    "residue_to_product_ratio": [
+      0.07,
+      0.09
+    ],
+    "moisture_pct_range": [
+      25,
+      40
+    ],
+    "cn_ratio": 81,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      14,
+      15
+    ],
+    "bulk_density_kg_m3": 149,
+    "silica_flag": false,
+    "ash_pct": 12,
+    "safeFeed": false,
+    "seasonality_days_window": 133,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1446
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "mustard-stalk",
+    "cropId": "mustard",
+    "name_en": "Mustard stalk",
+    "name_hi": "Mustard stalk",
+    "residue_to_product_ratio": [
+      0.06,
+      0.08
+    ],
+    "moisture_pct_range": [
+      25,
+      35
+    ],
+    "cn_ratio": 88,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      15,
+      16
+    ],
+    "bulk_density_kg_m3": 162,
+    "silica_flag": false,
+    "ash_pct": 15,
+    "safeFeed": true,
+    "seasonality_days_window": 144,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1483
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "soybean-straw",
+    "cropId": "soybean",
+    "name_en": "Soybean straw",
+    "name_hi": "Soybean straw",
+    "residue_to_product_ratio": [
+      0.1,
+      0.14
+    ],
+    "moisture_pct_range": [
+      25,
+      40
+    ],
+    "cn_ratio": 95,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      11,
+      17
+    ],
+    "bulk_density_kg_m3": 175,
+    "silica_flag": false,
+    "ash_pct": 18,
+    "safeFeed": true,
+    "seasonality_days_window": 55,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1520
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "groundnut-shell",
+    "cropId": "groundnut",
+    "name_en": "Groundnut shell",
+    "name_hi": "Groundnut shell",
+    "residue_to_product_ratio": [
+      0.05,
+      0.07
+    ],
+    "moisture_pct_range": [
+      8,
+      12
+    ],
+    "cn_ratio": 102,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      12,
+      18
+    ],
+    "bulk_density_kg_m3": 188,
+    "silica_flag": false,
+    "ash_pct": 5,
+    "safeFeed": true,
+    "seasonality_days_window": 66,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1557
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "arhar-stalk",
+    "cropId": "arhar",
+    "name_en": "Arhar stalk",
+    "name_hi": "Arhar stalk",
+    "residue_to_product_ratio": [
+      0.07,
+      0.09
+    ],
+    "moisture_pct_range": [
+      25,
+      35
+    ],
+    "cn_ratio": 29,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      13,
+      19
+    ],
+    "bulk_density_kg_m3": 56,
+    "silica_flag": false,
+    "ash_pct": 8,
+    "safeFeed": false,
+    "seasonality_days_window": 77,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1594
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "gram-stalk",
+    "cropId": "gram",
+    "name_en": "Gram stalk",
+    "name_hi": "Gram stalk",
+    "residue_to_product_ratio": [
+      0.06,
+      0.08
+    ],
+    "moisture_pct_range": [
+      25,
+      35
+    ],
+    "cn_ratio": 36,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      14,
+      20
+    ],
+    "bulk_density_kg_m3": 69,
+    "silica_flag": false,
+    "ash_pct": 11,
+    "safeFeed": true,
+    "seasonality_days_window": 88,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1631
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "jute-stick",
+    "cropId": "jute",
+    "name_en": "Jute stick",
+    "name_hi": "Jute stick",
+    "residue_to_product_ratio": [
+      0.1,
+      0.14
+    ],
+    "moisture_pct_range": [
+      20,
+      30
+    ],
+    "cn_ratio": 43,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      15,
+      14
+    ],
+    "bulk_density_kg_m3": 82,
+    "silica_flag": false,
+    "ash_pct": 14,
+    "safeFeed": true,
+    "seasonality_days_window": 99,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1168
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "bajra-stalk",
+    "cropId": "bajra",
+    "name_en": "Bajra stalk",
+    "name_hi": "Bajra stalk",
+    "residue_to_product_ratio": [
+      0.17,
+      0.23
+    ],
+    "moisture_pct_range": [
+      20,
+      35
+    ],
+    "cn_ratio": 50,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      11,
+      15
+    ],
+    "bulk_density_kg_m3": 95,
+    "silica_flag": false,
+    "ash_pct": 17,
+    "safeFeed": true,
+    "seasonality_days_window": 110,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1205
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "jowar-stalk",
+    "cropId": "jowar",
+    "name_en": "Jowar stalk",
+    "name_hi": "Jowar stalk",
+    "residue_to_product_ratio": [
+      0.15,
+      0.21
+    ],
+    "moisture_pct_range": [
+      20,
+      35
+    ],
+    "cn_ratio": 57,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      12,
+      16
+    ],
+    "bulk_density_kg_m3": 108,
+    "silica_flag": false,
+    "ash_pct": 4,
+    "safeFeed": false,
+    "seasonality_days_window": 121,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1242
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "coconut-husk",
+    "cropId": "coconut",
+    "name_en": "Coconut husk",
+    "name_hi": "Coconut husk",
+    "residue_to_product_ratio": [
+      0.09,
+      0.11
+    ],
+    "moisture_pct_range": [
+      10,
+      15
+    ],
+    "cn_ratio": 64,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      13,
+      17
+    ],
+    "bulk_density_kg_m3": 121,
+    "silica_flag": false,
+    "ash_pct": 7,
+    "safeFeed": true,
+    "seasonality_days_window": 132,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1279
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "coconut-shell",
+    "cropId": "coconut",
+    "name_en": "Coconut shell",
+    "name_hi": "Coconut shell",
+    "residue_to_product_ratio": [
+      0.07,
+      0.09
+    ],
+    "moisture_pct_range": [
+      10,
+      15
+    ],
+    "cn_ratio": 71,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      14,
+      18
+    ],
+    "bulk_density_kg_m3": 134,
+    "silica_flag": false,
+    "ash_pct": 10,
+    "safeFeed": true,
+    "seasonality_days_window": 143,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1316
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "banana-pseudostem",
+    "cropId": "banana",
+    "name_en": "Banana pseudostem",
+    "name_hi": "Banana pseudostem",
+    "residue_to_product_ratio": [
+      0.11,
+      0.15
+    ],
+    "moisture_pct_range": [
+      60,
+      80
+    ],
+    "cn_ratio": 78,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      15,
+      19
+    ],
+    "bulk_density_kg_m3": 147,
+    "silica_flag": false,
+    "ash_pct": 13,
+    "safeFeed": true,
+    "seasonality_days_window": 54,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1353
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "potato-haulm",
+    "cropId": "potato",
+    "name_en": "Potato haulm",
+    "name_hi": "Potato haulm",
+    "residue_to_product_ratio": [
+      0.09,
+      0.11
+    ],
+    "moisture_pct_range": [
+      25,
+      45
+    ],
+    "cn_ratio": 85,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      11,
+      20
+    ],
+    "bulk_density_kg_m3": 160,
+    "silica_flag": false,
+    "ash_pct": 16,
+    "safeFeed": false,
+    "seasonality_days_window": 65,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1390
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "sugarcane-leaves",
+    "cropId": "sugarcane",
+    "name_en": "Sugarcane leaves",
+    "name_hi": "Sugarcane leaves",
+    "residue_to_product_ratio": [
+      0.1,
+      0.14
+    ],
+    "moisture_pct_range": [
+      40,
+      65
+    ],
+    "cn_ratio": 92,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      12,
+      14
+    ],
+    "bulk_density_kg_m3": 173,
+    "silica_flag": false,
+    "ash_pct": 19,
+    "safeFeed": true,
+    "seasonality_days_window": 76,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1427
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "maize-leaves",
+    "cropId": "maize",
+    "name_en": "Maize leaves",
+    "name_hi": "Maize leaves",
+    "residue_to_product_ratio": [
+      0.12,
+      0.16
+    ],
+    "moisture_pct_range": [
+      30,
+      50
+    ],
+    "cn_ratio": 99,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      13,
+      15
+    ],
+    "bulk_density_kg_m3": 186,
+    "silica_flag": false,
+    "ash_pct": 6,
+    "safeFeed": true,
+    "seasonality_days_window": 87,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1464
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "cotton-bolls",
+    "cropId": "cotton",
+    "name_en": "Cotton sticks and bolls",
+    "name_hi": "Cotton sticks and bolls",
+    "residue_to_product_ratio": [
+      0.09,
+      0.11
+    ],
+    "moisture_pct_range": [
+      20,
+      35
+    ],
+    "cn_ratio": 26,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      14,
+      16
+    ],
+    "bulk_density_kg_m3": 54,
+    "silica_flag": false,
+    "ash_pct": 9,
+    "safeFeed": true,
+    "seasonality_days_window": 98,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1501
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "soybean-pods",
+    "cropId": "soybean",
+    "name_en": "Soybean pods",
+    "name_hi": "Soybean pods",
+    "residue_to_product_ratio": [
+      0.08,
+      0.1
+    ],
+    "moisture_pct_range": [
+      10,
+      18
+    ],
+    "cn_ratio": 33,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      15,
+      17
+    ],
+    "bulk_density_kg_m3": 67,
+    "silica_flag": false,
+    "ash_pct": 12,
+    "safeFeed": false,
+    "seasonality_days_window": 109,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1538
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "mustard-husk",
+    "cropId": "mustard",
+    "name_en": "Mustard husk",
+    "name_hi": "Mustard husk",
+    "residue_to_product_ratio": [
+      0.06,
+      0.08
+    ],
+    "moisture_pct_range": [
+      12,
+      20
+    ],
+    "cn_ratio": 40,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      11,
+      18
+    ],
+    "bulk_density_kg_m3": 80,
+    "silica_flag": false,
+    "ash_pct": 15,
+    "safeFeed": true,
+    "seasonality_days_window": 120,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1575
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "rice-bran",
+    "cropId": "rice",
+    "name_en": "Rice bran",
+    "name_hi": "Rice bran",
+    "residue_to_product_ratio": [
+      0.07,
+      0.09
+    ],
+    "moisture_pct_range": [
+      10,
+      14
+    ],
+    "cn_ratio": 47,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      12,
+      19
+    ],
+    "bulk_density_kg_m3": 93,
+    "silica_flag": false,
+    "ash_pct": 18,
+    "safeFeed": true,
+    "seasonality_days_window": 131,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1612
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "rice-stubble",
+    "cropId": "rice",
+    "name_en": "Rice stubble",
+    "name_hi": "Rice stubble",
+    "residue_to_product_ratio": [
+      0.14,
+      0.18
+    ],
+    "moisture_pct_range": [
+      20,
+      35
+    ],
+    "cn_ratio": 54,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      13,
+      20
+    ],
+    "bulk_density_kg_m3": 106,
+    "silica_flag": true,
+    "ash_pct": 5,
+    "safeFeed": false,
+    "seasonality_days_window": 142,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1649
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "wheat-bran",
+    "cropId": "wheat",
+    "name_en": "Wheat bran",
+    "name_hi": "Wheat bran",
+    "residue_to_product_ratio": [
+      0.08,
+      0.1
+    ],
+    "moisture_pct_range": [
+      10,
+      14
+    ],
+    "cn_ratio": 61,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      14,
+      14
+    ],
+    "bulk_density_kg_m3": 119,
+    "silica_flag": false,
+    "ash_pct": 8,
+    "safeFeed": false,
+    "seasonality_days_window": 53,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1186
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "wheat-stubble",
+    "cropId": "wheat",
+    "name_en": "Wheat stubble",
+    "name_hi": "Wheat stubble",
+    "residue_to_product_ratio": [
+      0.1,
+      0.14
+    ],
+    "moisture_pct_range": [
+      18,
+      30
+    ],
+    "cn_ratio": 68,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      15,
+      15
+    ],
+    "bulk_density_kg_m3": 132,
+    "silica_flag": false,
+    "ash_pct": 11,
+    "safeFeed": true,
+    "seasonality_days_window": 64,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1223
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "maize-stover",
+    "cropId": "maize",
+    "name_en": "Maize stover",
+    "name_hi": "Maize stover",
+    "residue_to_product_ratio": [
+      0.15,
+      0.21
+    ],
+    "moisture_pct_range": [
+      28,
+      48
+    ],
+    "cn_ratio": 75,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      11,
+      16
+    ],
+    "bulk_density_kg_m3": 145,
+    "silica_flag": false,
+    "ash_pct": 14,
+    "safeFeed": true,
+    "seasonality_days_window": 75,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1260
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "cottonseed-hull",
+    "cropId": "cotton",
+    "name_en": "Cottonseed hull",
+    "name_hi": "Cottonseed hull",
+    "residue_to_product_ratio": [
+      0.04,
+      0.06
+    ],
+    "moisture_pct_range": [
+      8,
+      12
+    ],
+    "cn_ratio": 82,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      12,
+      17
+    ],
+    "bulk_density_kg_m3": 158,
+    "silica_flag": false,
+    "ash_pct": 17,
+    "safeFeed": true,
+    "seasonality_days_window": 86,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1297
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "mustard-pods",
+    "cropId": "mustard",
+    "name_en": "Mustard pods",
+    "name_hi": "Mustard pods",
+    "residue_to_product_ratio": [
+      0.05,
+      0.07
+    ],
+    "moisture_pct_range": [
+      10,
+      18
+    ],
+    "cn_ratio": 89,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      13,
+      18
+    ],
+    "bulk_density_kg_m3": 171,
+    "silica_flag": false,
+    "ash_pct": 4,
+    "safeFeed": false,
+    "seasonality_days_window": 97,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1334
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "groundnut-haulm",
+    "cropId": "groundnut",
+    "name_en": "Groundnut haulm",
+    "name_hi": "Groundnut haulm",
+    "residue_to_product_ratio": [
+      0.1,
+      0.14
+    ],
+    "moisture_pct_range": [
+      20,
+      35
+    ],
+    "cn_ratio": 96,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      14,
+      19
+    ],
+    "bulk_density_kg_m3": 184,
+    "silica_flag": false,
+    "ash_pct": 7,
+    "safeFeed": true,
+    "seasonality_days_window": 108,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1371
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "arhar-pod-shell",
+    "cropId": "arhar",
+    "name_en": "Arhar pod shells",
+    "name_hi": "Arhar pod shells",
+    "residue_to_product_ratio": [
+      0.04,
+      0.06
+    ],
+    "moisture_pct_range": [
+      10,
+      18
+    ],
+    "cn_ratio": 103,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      15,
+      20
+    ],
+    "bulk_density_kg_m3": 52,
+    "silica_flag": false,
+    "ash_pct": 10,
+    "safeFeed": true,
+    "seasonality_days_window": 119,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1408
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "gram-husk",
+    "cropId": "gram",
+    "name_en": "Gram husk",
+    "name_hi": "Gram husk",
+    "residue_to_product_ratio": [
+      0.05,
+      0.07
+    ],
+    "moisture_pct_range": [
+      10,
+      18
+    ],
+    "cn_ratio": 30,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      11,
+      14
+    ],
+    "bulk_density_kg_m3": 65,
+    "silica_flag": false,
+    "ash_pct": 13,
+    "safeFeed": true,
+    "seasonality_days_window": 130,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1445
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "jute-residue",
+    "cropId": "jute",
+    "name_en": "Jute leaf residue",
+    "name_hi": "Jute leaf residue",
+    "residue_to_product_ratio": [
+      0.09,
+      0.11
+    ],
+    "moisture_pct_range": [
+      25,
+      40
+    ],
+    "cn_ratio": 37,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      12,
+      15
+    ],
+    "bulk_density_kg_m3": 78,
+    "silica_flag": false,
+    "ash_pct": 16,
+    "safeFeed": false,
+    "seasonality_days_window": 141,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1482
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "bajra-husk",
+    "cropId": "bajra",
+    "name_en": "Bajra husk",
+    "name_hi": "Bajra husk",
+    "residue_to_product_ratio": [
+      0.06,
+      0.08
+    ],
+    "moisture_pct_range": [
+      10,
+      18
+    ],
+    "cn_ratio": 44,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      13,
+      16
+    ],
+    "bulk_density_kg_m3": 91,
+    "silica_flag": false,
+    "ash_pct": 19,
+    "safeFeed": true,
+    "seasonality_days_window": 52,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1519
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "jowar-panicle",
+    "cropId": "jowar",
+    "name_en": "Jowar panicle",
+    "name_hi": "Jowar panicle",
+    "residue_to_product_ratio": [
+      0.08,
+      0.1
+    ],
+    "moisture_pct_range": [
+      12,
+      22
+    ],
+    "cn_ratio": 51,
+    "lignin_class": "high",
+    "cellulose_class": "low",
+    "calorific_mj_kg_range": [
+      14,
+      17
+    ],
+    "bulk_density_kg_m3": 104,
+    "silica_flag": false,
+    "ash_pct": 6,
+    "safeFeed": true,
+    "seasonality_days_window": 63,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1556
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "banana-leaves",
+    "cropId": "banana",
+    "name_en": "Banana leaves",
+    "name_hi": "Banana leaves",
+    "residue_to_product_ratio": [
+      0.12,
+      0.16
+    ],
+    "moisture_pct_range": [
+      55,
+      75
+    ],
+    "cn_ratio": 58,
+    "lignin_class": "low",
+    "cellulose_class": "medium",
+    "calorific_mj_kg_range": [
+      15,
+      18
+    ],
+    "bulk_density_kg_m3": 117,
+    "silica_flag": false,
+    "ash_pct": 9,
+    "safeFeed": true,
+    "seasonality_days_window": 74,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1593
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  },
+  {
+    "id": "potato-peel",
+    "cropId": "potato",
+    "name_en": "Potato peel",
+    "name_hi": "Potato peel",
+    "residue_to_product_ratio": [
+      0.07,
+      0.09
+    ],
+    "moisture_pct_range": [
+      65,
+      80
+    ],
+    "cn_ratio": 65,
+    "lignin_class": "medium",
+    "cellulose_class": "high",
+    "calorific_mj_kg_range": [
+      11,
+      19
+    ],
+    "bulk_density_kg_m3": 130,
+    "silica_flag": false,
+    "ash_pct": 12,
+    "safeFeed": false,
+    "seasonality_days_window": 85,
+    "burn_emission_factors": {
+      "co2e_kg_per_tonne": 1630
+    },
+    "source": "Indicative planning default; verify locally",
+    "confidence": 0.55,
+    "notes": "Synthetic knowledge-base profile; confirm with local agronomy guidance."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "name": "agricycle",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/web",
+    "packages/data",
+    "packages/engine"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n web,api -c green,blue \"npm:dev:web\" \"npm:dev:api\"",
+    "dev:web": "npm run dev --workspace @agricycle/web",
+    "dev:api": "python -m uvicorn apps.api.main:app --reload --reload-dir apps/api --reload-dir packages/data/generated --reload-include '*.py' --reload-include '*.json' --port 8000",
+    "build": "npm run build --workspace @agricycle/web",
+    "typecheck": "tsc -b",
+    "lint": "eslint apps/web/src packages/engine/src packages/data/src",
+    "test": "vitest run",
+    "test:api": "python -m pytest apps/api/tests -p no:cacheprovider",
+    "test:e2e": "playwright test -c e2e/playwright.config.ts",
+    "seed": "tsx scripts/generate-dataset.ts",
+    "verify": "npm run typecheck && npm run lint && npm run test && npm run test:api && npm run test:e2e && npm run build && node -e \"console.log('AgriCycle verification passed.')\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "tsx": "^4.19.2",
+    "typescript": "~5.7.3",
+    "vitest": "^2.1.8"
+  }
+}
